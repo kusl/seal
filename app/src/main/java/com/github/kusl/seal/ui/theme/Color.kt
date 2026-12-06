@@ -1,0 +1,83 @@
+package com.github.kusl.seal.ui.theme
+
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.ui.graphics.Color
+
+// Material 3 tonal-spot schemes generated from Seal's original seed colour #A3D48D, used when
+// dynamic colour is off or unavailable (Android 11 and older).
+
+internal val lightScheme = lightColorScheme(
+    primary = Color(0xFF426834),
+    onPrimary = Color(0xFFFFFFFF),
+    primaryContainer = Color(0xFFC3EFAD),
+    onPrimaryContainer = Color(0xFF2B4F1E),
+    secondary = Color(0xFF54624D),
+    onSecondary = Color(0xFFFFFFFF),
+    secondaryContainer = Color(0xFFD8E7CC),
+    onSecondaryContainer = Color(0xFF3D4B36),
+    tertiary = Color(0xFF386667),
+    onTertiary = Color(0xFFFFFFFF),
+    tertiaryContainer = Color(0xFFBCEBED),
+    onTertiaryContainer = Color(0xFF1E4E4F),
+    error = Color(0xFFBA1A1A),
+    onError = Color(0xFFFFFFFF),
+    errorContainer = Color(0xFFFFDAD6),
+    onErrorContainer = Color(0xFF93000A),
+    background = Color(0xFFF8FAF0),
+    onBackground = Color(0xFF191D17),
+    surface = Color(0xFFF8FAF0),
+    onSurface = Color(0xFF191D17),
+    surfaceVariant = Color(0xFFDFE4D7),
+    onSurfaceVariant = Color(0xFF43483F),
+    outline = Color(0xFF73796E),
+    outlineVariant = Color(0xFFC3C8BB),
+    inverseSurface = Color(0xFF2E312B),
+    inverseOnSurface = Color(0xFFEFF2E8),
+    inversePrimary = Color(0xFFA7D293),
+    surfaceDim = Color(0xFFD8DBD1),
+    surfaceBright = Color(0xFFF8FAF0),
+    surfaceContainerLowest = Color(0xFFFFFFFF),
+    surfaceContainerLow = Color(0xFFF2F5EB),
+    surfaceContainer = Color(0xFFECEFE5),
+    surfaceContainerHigh = Color(0xFFE7E9DF),
+    surfaceContainerHighest = Color(0xFFE1E4DA),
+)
+
+internal val darkScheme = darkColorScheme(
+    primary = Color(0xFFA7D293),
+    onPrimary = Color(0xFF143809),
+    primaryContainer = Color(0xFF2B4F1E),
+    onPrimaryContainer = Color(0xFFC3EFAD),
+    secondary = Color(0xFFBCCBB1),
+    onSecondary = Color(0xFF273421),
+    secondaryContainer = Color(0xFF3D4B36),
+    onSecondaryContainer = Color(0xFFD8E7CC),
+    tertiary = Color(0xFFA0CFD1),
+    onTertiary = Color(0xFF003738),
+    tertiaryContainer = Color(0xFF1E4E4F),
+    onTertiaryContainer = Color(0xFFBCEBED),
+    error = Color(0xFFFFB4AB),
+    onError = Color(0xFF690005),
+    errorContainer = Color(0xFF93000A),
+    onErrorContainer = Color(0xFFFFDAD6),
+    background = Color(0xFF11140F),
+    onBackground = Color(0xFFE1E4DA),
+    surface = Color(0xFF11140F),
+    onSurface = Color(0xFFE1E4DA),
+    surfaceVariant = Color(0xFF43483F),
+    onSurfaceVariant = Color(0xFFC3C8BB),
+    outline = Color(0xFF8D9387),
+    outlineVariant = Color(0xFF43483F),
+    inverseSurface = Color(0xFFE1E4DA),
+    inverseOnSurface = Color(0xFF2E312B),
+    inversePrimary = Color(0xFF426834),
+    surfaceDim = Color(0xFF11140F),
+    surfaceBright = Color(0xFF373A33),
+    surfaceContainerLowest = Color(0xFF0C0F0A),
+    surfaceContainerLow = Color(0xFF191D17),
+    surfaceContainer = Color(0xFF1D211B),
+    surfaceContainerHigh = Color(0xFF272B25),
+    surfaceContainerHighest = Color(0xFF32362F),
+)
+
