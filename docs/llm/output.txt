@@ -524,3 +524,777 @@ real	0m2.933s
 user	0m0.121s
 sys	0m0.055s
 kushal@fedora:~/src/kotlin/Seal$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+kushal@fedora:~/src/kotlin/Seal$ cd ~/src/kotlin/Seal; time git checkout -b rewrite; time git rm -r -q -- . ':(exclude)docs/llm' ':(exclude)export.sh'; time unzip -o ~/Downloads/seal-rewrite.zip; time git add -A && git commit -m "Rewrite Seal from the ground up";
+Switched to a new branch 'rewrite'
+
+real	0m0.003s
+user	0m0.000s
+sys	0m0.003s
+
+real	0m0.034s
+user	0m0.007s
+sys	0m0.025s
+Archive:  /home/kushal/Downloads/seal-rewrite.zip
+  inflating: .gitattributes          
+  inflating: settings.gradle.kts     
+  inflating: gradlew                 
+   creating: .github/
+  inflating: .github/dependabot.yml  
+   creating: .github/workflows/
+  inflating: .github/workflows/pr-check.yml  
+  inflating: .github/workflows/release.yml  
+  inflating: app/build.gradle.kts    
+   creating: app/src/
+   creating: app/src/test/
+   creating: app/src/test/java/
+   creating: app/src/test/java/com/
+   creating: app/src/test/java/com/github/
+   creating: app/src/test/java/com/github/kusl/
+   creating: app/src/test/java/com/github/kusl/seal/
+   creating: app/src/test/java/com/github/kusl/seal/util/
+  inflating: app/src/test/java/com/github/kusl/seal/util/FormattingTest.kt  
+   creating: app/src/test/java/com/github/kusl/seal/ui/
+  inflating: app/src/test/java/com/github/kusl/seal/ui/ScreensTest.kt  
+   creating: app/src/test/java/com/github/kusl/seal/ytdlp/
+  inflating: app/src/test/java/com/github/kusl/seal/ytdlp/ArgumentTokenizerTest.kt  
+  inflating: app/src/test/java/com/github/kusl/seal/ytdlp/MediaInfoParserTest.kt  
+  inflating: app/src/test/java/com/github/kusl/seal/ytdlp/YtDlpOutputTest.kt  
+  inflating: app/src/test/java/com/github/kusl/seal/ytdlp/CommandBuilderTest.kt  
+  inflating: app/src/test/java/com/github/kusl/seal/ytdlp/FormatOptionsTest.kt  
+   creating: app/src/test/java/com/github/kusl/seal/storage/
+  inflating: app/src/test/java/com/github/kusl/seal/storage/WorkFilesTest.kt  
+   creating: app/src/test/java/com/github/kusl/seal/data/
+  inflating: app/src/test/java/com/github/kusl/seal/data/SettingsSerializationTest.kt  
+   creating: app/src/test/java/com/github/kusl/seal/download/
+  inflating: app/src/test/java/com/github/kusl/seal/download/ProgressThrottleTest.kt  
+   creating: app/src/main/
+   creating: app/src/main/java/
+   creating: app/src/main/java/com/
+   creating: app/src/main/java/com/github/
+   creating: app/src/main/java/com/github/kusl/
+   creating: app/src/main/java/com/github/kusl/seal/
+   creating: app/src/main/java/com/github/kusl/seal/util/
+  inflating: app/src/main/java/com/github/kusl/seal/util/Formatting.kt  
+   creating: app/src/main/java/com/github/kusl/seal/ui/
+   creating: app/src/main/java/com/github/kusl/seal/ui/components/
+  inflating: app/src/main/java/com/github/kusl/seal/ui/components/Components.kt  
+   creating: app/src/main/java/com/github/kusl/seal/ui/history/
+  inflating: app/src/main/java/com/github/kusl/seal/ui/history/HistoryScreen.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/ui/SealAppUi.kt  
+   creating: app/src/main/java/com/github/kusl/seal/ui/queue/
+  inflating: app/src/main/java/com/github/kusl/seal/ui/queue/QueueScreen.kt  
+   creating: app/src/main/java/com/github/kusl/seal/ui/theme/
+  inflating: app/src/main/java/com/github/kusl/seal/ui/theme/Color.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/ui/theme/Theme.kt  
+   creating: app/src/main/java/com/github/kusl/seal/ui/settings/
+  inflating: app/src/main/java/com/github/kusl/seal/ui/settings/SettingsScreen.kt  
+   creating: app/src/main/java/com/github/kusl/seal/ui/download/
+  inflating: app/src/main/java/com/github/kusl/seal/ui/download/DownloadViewModel.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/ui/download/DownloadScreen.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/ui/download/FormatSheet.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/MainActivity.kt  
+   creating: app/src/main/java/com/github/kusl/seal/ytdlp/
+  inflating: app/src/main/java/com/github/kusl/seal/ytdlp/YtDlpOutput.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/ytdlp/MediaInfoParser.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/ytdlp/YtDlpRuntime.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/ytdlp/MediaInfo.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/ytdlp/CommandBuilder.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/ytdlp/ArgumentTokenizer.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/SealApp.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/CrashReporting.kt  
+   creating: app/src/main/java/com/github/kusl/seal/storage/
+  inflating: app/src/main/java/com/github/kusl/seal/storage/FileActions.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/storage/OutputStore.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/storage/WorkFiles.kt  
+   creating: app/src/main/java/com/github/kusl/seal/data/
+  inflating: app/src/main/java/com/github/kusl/seal/data/History.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/data/Stores.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/data/Settings.kt  
+   creating: app/src/main/java/com/github/kusl/seal/download/
+  inflating: app/src/main/java/com/github/kusl/seal/download/DownloadService.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/download/DownloadManager.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/download/ProgressThrottle.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/download/DownloadTask.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/download/Notifications.kt  
+  inflating: app/src/main/java/com/github/kusl/seal/AppContainer.kt  
+   creating: app/src/main/res/
+   creating: app/src/main/res/xml/
+  inflating: app/src/main/res/xml/file_paths.xml  
+   creating: app/src/main/res/values/
+  inflating: app/src/main/res/values/strings.xml  
+  inflating: app/src/main/res/values/ic_launcher_background.xml  
+  inflating: app/src/main/res/values/themes.xml  
+  inflating: app/src/main/res/values/colors.xml  
+   creating: app/src/main/res/mipmap-anydpi/
+  inflating: app/src/main/res/mipmap-anydpi/ic_launcher_round.xml  
+  inflating: app/src/main/res/mipmap-anydpi/ic_launcher.xml  
+   creating: app/src/main/res/drawable/
+  inflating: app/src/main/res/drawable/ic_keyboard_arrow_up.xml  
+  inflating: app/src/main/res/drawable/ic_playlist_play.xml  
+  inflating: app/src/main/res/drawable/ic_clear_all.xml  
+  inflating: app/src/main/res/drawable/ic_error.xml  
+  inflating: app/src/main/res/drawable/ic_download_filled.xml  
+  inflating: app/src/main/res/drawable/ic_search.xml  
+  inflating: app/src/main/res/drawable/ic_content_copy.xml  
+  inflating: app/src/main/res/drawable/ic_share.xml  
+  inflating: app/src/main/res/drawable/ic_downloading_filled.xml  
+  inflating: app/src/main/res/drawable/ic_music_note.xml  
+  inflating: app/src/main/res/drawable/ic_stop_circle.xml  
+  inflating: app/src/main/res/drawable/ic_close.xml  
+  inflating: app/src/main/res/drawable/ic_link.xml  
+  inflating: app/src/main/res/drawable/ic_launcher_foreground.xml  
+  inflating: app/src/main/res/drawable/ic_download.xml  
+  inflating: app/src/main/res/drawable/ic_launcher_monochrome.xml  
+  inflating: app/src/main/res/drawable/ic_history_filled.xml  
+  inflating: app/src/main/res/drawable/ic_check_circle.xml  
+  inflating: app/src/main/res/drawable/ic_history.xml  
+  inflating: app/src/main/res/drawable/ic_refresh.xml  
+  inflating: app/src/main/res/drawable/ic_movie.xml  
+  inflating: app/src/main/res/drawable/ic_settings_filled.xml  
+  inflating: app/src/main/res/drawable/ic_delete.xml  
+  inflating: app/src/main/res/drawable/ic_more_vert.xml  
+  inflating: app/src/main/res/drawable/ic_article.xml  
+  inflating: app/src/main/res/drawable/ic_content_paste.xml  
+  inflating: app/src/main/res/drawable/ic_settings.xml  
+  inflating: app/src/main/res/drawable/ic_downloading.xml  
+  inflating: app/src/main/res/drawable/ic_tune.xml  
+  inflating: app/src/main/res/drawable/ic_open_in_new.xml  
+   creating: app/src/main/res/values-night/
+  inflating: app/src/main/res/values-night/themes.xml  
+  inflating: app/src/main/res/values-night/colors.xml  
+  inflating: app/src/main/AndroidManifest.xml  
+  inflating: app/proguard-rules.pro  
+  inflating: README.md               
+  inflating: LICENSE                 
+  inflating: .gitignore              
+  inflating: gradle.properties       
+   creating: gradle/
+   creating: gradle/wrapper/
+  inflating: gradle/wrapper/gradle-wrapper.jar  
+  inflating: gradle/wrapper/gradle-wrapper.properties  
+  inflating: gradle/libs.versions.toml  
+  inflating: gradle/gradle-daemon-jvm.properties  
+  inflating: gradlew.bat             
+  inflating: CHANGELOG.md            
+  inflating: docs/architecture.md    
+
+real	0m0.011s
+user	0m0.005s
+sys	0m0.005s
+
+real	0m0.016s
+user	0m0.004s
+sys	0m0.010s
+[rewrite 1fd13d85] Rewrite Seal from the ground up
+ 477 files changed, 6653 insertions(+), 59959 deletions(-)
+ create mode 100644 .gitattributes
+ delete mode 100644 .github/FUNDING.yml
+ delete mode 100644 .github/ISSUE_TEMPLATE/bug_report.yml
+ delete mode 100644 .github/ISSUE_TEMPLATE/config.yml
+ delete mode 100644 .github/ISSUE_TEMPLATE/feature_request.yml
+ create mode 100644 .github/dependabot.yml
+ delete mode 100644 .github/workflows/Issue-Handler.yaml
+ delete mode 100644 .github/workflows/android.yml
+ delete mode 100644 .github/workflows/android_ci.yml
+ delete mode 100644 .github/workflows/close-stale-issues.yml
+ create mode 100644 .github/workflows/pr-check.yml
+ delete mode 100644 .github/workflows/sponsor.yml
+ delete mode 100644 .idea/AndroidProjectSystem.xml
+ delete mode 100644 .idea/appInsightsSettings.xml
+ delete mode 100644 .idea/codeStyles/Project.xml
+ delete mode 100644 .idea/codeStyles/codeStyleConfig.xml
+ delete mode 100644 .idea/compiler.xml
+ delete mode 100644 .idea/deploymentTargetSelector.xml
+ delete mode 100644 .idea/gradle.xml
+ delete mode 100644 .idea/icon.png
+ delete mode 100644 .idea/inspectionProfiles/Project_Default.xml
+ delete mode 100644 .idea/kotlinc.xml
+ delete mode 100644 .idea/ktfmt.xml
+ delete mode 100644 .idea/markdown.xml
+ delete mode 100644 .idea/migrations.xml
+ delete mode 100644 .idea/misc.xml
+ delete mode 100644 .idea/other.xml
+ delete mode 100644 .idea/runConfigurations.xml
+ delete mode 100644 .idea/studiobot.xml
+ delete mode 100644 .idea/vcs.xml
+ delete mode 100644 CODE_OF_CONDUCT.md
+ delete mode 100644 CONTRIBUTING.md
+ delete mode 100644 app/.gitignore
+ delete mode 100644 app/schemas/com.junkfood.seal.database.AppDatabase/1.json
+ delete mode 100644 app/schemas/com.junkfood.seal.database.AppDatabase/2.json
+ delete mode 100644 app/schemas/com.junkfood.seal.database.AppDatabase/3.json
+ delete mode 100644 app/schemas/com.junkfood.seal.database.AppDatabase/4.json
+ delete mode 100644 app/schemas/com.junkfood.seal.database.AppDatabase/5.json
+ delete mode 100644 app/src/androidTest/java/com/junkfood/seal/ExampleInstrumentedTest.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/AppContainer.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/CrashReporting.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/MainActivity.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/SealApp.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/data/History.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/data/Settings.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/data/Stores.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/download/DownloadManager.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/download/DownloadService.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/download/DownloadTask.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/download/Notifications.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/download/ProgressThrottle.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/storage/FileActions.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/storage/OutputStore.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/storage/WorkFiles.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/SealAppUi.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/components/Components.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/download/DownloadScreen.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/download/DownloadViewModel.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/download/FormatSheet.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/history/HistoryScreen.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/queue/QueueScreen.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/settings/SettingsScreen.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/theme/Color.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ui/theme/Theme.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/util/Formatting.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ytdlp/ArgumentTokenizer.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ytdlp/CommandBuilder.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ytdlp/MediaInfo.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ytdlp/MediaInfoParser.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ytdlp/YtDlpOutput.kt
+ create mode 100644 app/src/main/java/com/github/kusl/seal/ytdlp/YtDlpRuntime.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/App.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/CrashReportActivity.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/DownloadService.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/Downloader.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/MainActivity.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/MainThreadWatchdog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/NotificationActionReceiver.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/QuickDownloadActivity.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/database/AppDatabase.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/database/VideoInfoDao.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/database/backup/Backup.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/database/backup/BackupUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/database/objects/CommandTemplate.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/database/objects/CookieProfile.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/database/objects/DownloadedVideoInfo.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/database/objects/OptionShortcut.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/download/DownloaderV2.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/download/Task.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/download/TaskFactory.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/common/AnimatedComposable.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/common/AsyncImageImpl.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/common/CompositionLocals.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/common/Ext.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/common/HapticFeedback.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/common/Route.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/common/motion/AnimationSpecs.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/common/motion/MaterialSharedAxis.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/common/motion/MotionConstants.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/ActionSheetItems.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/Buttons.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/Chips.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/CommonComponents.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/DialogItems.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/Dialogs.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/DownloadQueueItem.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/FormatItem.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/IconButtons.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/ModalBottomSheetM2.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/ModalBottomSheetM3.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/PreferenceItems.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/SearchBar.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/SegementedButton.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/SelectionGroup.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/SettingItem.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/SponsorItem.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/TextField.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/VideoCard.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/component/VideoListItem.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/AppEntry.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/AppUpdater.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/NavigationDrawer.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/UpdateDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/WelcomeDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/YtdlpUpdater.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/command/TaskListPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/command/TaskLogPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/download/DownloadPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/download/DownloadSettingsDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/download/HomePageViewModel.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/download/MeteredNetworkDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/download/NotificationPermissionDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/download/PlaylistSelectionDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/download/VideoSectionSlider.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/downloadv2/ActionSheet.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/downloadv2/DownloadPageV2.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/downloadv2/TopBarNestedScrollConnection.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/downloadv2/VideoCardV2.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/downloadv2/configure/DownloadDialogV2.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/downloadv2/configure/DownloadDialogViewModel.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/downloadv2/configure/FormatPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/downloadv2/configure/InputUrlDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/downloadv2/configure/PlaylistSelectionPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/BasePreferencePage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/SettingsPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/about/AboutPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/about/CreditsPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/about/SponsorPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/about/UpdatePage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/appearance/AppearancePreferences.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/appearance/DarkThemePreferences.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/appearance/LanguagesPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/command/CommandTemplateDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/command/TemplateEditPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/command/TemplateListPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/directory/DirectoryPreferenceDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/directory/DownloadDirectoryPreferences.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/format/DownloadFormatPreferences.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/format/FormatSettingDialogs.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/format/SubtitlePreference.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/general/AdvancedSettingDialogs.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/general/GeneralDownloadPreferences.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/general/YtdlpUpdateDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/interaction/InteractionPreferencePage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/interaction/InterfaceCustomizationDialogs.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/network/CookieProfilesPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/network/CookiesViewModel.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/network/NetworkPreferences.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/network/NetworkSettingDialogs.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/network/WebViewPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/settings/troubleshooting/TroubleshootingPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/videolist/ExportImportDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/videolist/RemoveItemDialog.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/videolist/VideoDetailDrawer.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/videolist/VideoListPage.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/page/videolist/VideoListViewModel.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/svg/VectorPreviews.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/svg/__DrawableVectors.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/svg/drawablevectors/Coder.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/svg/drawablevectors/Download.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/svg/drawablevectors/VideoFiles.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/svg/drawablevectors/VideoSteaming.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/theme/ColorScheme.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/theme/Shape.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/theme/Theme.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/ui/theme/Type.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/DatabaseUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/DateTimeUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/DownloadUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/FileUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/LanguageSettings.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/NotificationUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/PreferenceUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/SponsorData.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/SponsorUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/TextUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/UpdateUtil.kt
+ delete mode 100644 app/src/main/java/com/junkfood/seal/util/VideoInfo.kt
+ delete mode 100644 app/src/main/res/drawable-anydpi-v24/ic_stat_seal.xml
+ delete mode 100644 app/src/main/res/drawable-hdpi/ic_stat_seal.png
+ delete mode 100644 app/src/main/res/drawable-mdpi/ic_stat_seal.png
+ delete mode 100644 app/src/main/res/drawable-xhdpi/ic_stat_seal.png
+ delete mode 100644 app/src/main/res/drawable-xxhdpi/ic_stat_seal.png
+ create mode 100644 app/src/main/res/drawable/ic_article.xml
+ create mode 100644 app/src/main/res/drawable/ic_check_circle.xml
+ create mode 100644 app/src/main/res/drawable/ic_clear_all.xml
+ create mode 100644 app/src/main/res/drawable/ic_close.xml
+ create mode 100644 app/src/main/res/drawable/ic_content_copy.xml
+ create mode 100644 app/src/main/res/drawable/ic_content_paste.xml
+ create mode 100644 app/src/main/res/drawable/ic_delete.xml
+ create mode 100644 app/src/main/res/drawable/ic_download.xml
+ create mode 100644 app/src/main/res/drawable/ic_download_filled.xml
+ create mode 100644 app/src/main/res/drawable/ic_downloading.xml
+ create mode 100644 app/src/main/res/drawable/ic_downloading_filled.xml
+ create mode 100644 app/src/main/res/drawable/ic_error.xml
+ create mode 100644 app/src/main/res/drawable/ic_history.xml
+ create mode 100644 app/src/main/res/drawable/ic_history_filled.xml
+ create mode 100644 app/src/main/res/drawable/ic_keyboard_arrow_up.xml
+ create mode 100644 app/src/main/res/drawable/ic_link.xml
+ create mode 100644 app/src/main/res/drawable/ic_more_vert.xml
+ create mode 100644 app/src/main/res/drawable/ic_movie.xml
+ create mode 100644 app/src/main/res/drawable/ic_music_note.xml
+ create mode 100644 app/src/main/res/drawable/ic_open_in_new.xml
+ create mode 100644 app/src/main/res/drawable/ic_playlist_play.xml
+ create mode 100644 app/src/main/res/drawable/ic_refresh.xml
+ create mode 100644 app/src/main/res/drawable/ic_search.xml
+ create mode 100644 app/src/main/res/drawable/ic_settings.xml
+ create mode 100644 app/src/main/res/drawable/ic_settings_filled.xml
+ create mode 100644 app/src/main/res/drawable/ic_share.xml
+ create mode 100644 app/src/main/res/drawable/ic_stop_circle.xml
+ create mode 100644 app/src/main/res/drawable/ic_tune.xml
+ delete mode 100644 app/src/main/res/drawable/icons8_matrix.xml
+ delete mode 100644 app/src/main/res/drawable/icons8_telegram_app.xml
+ delete mode 100644 app/src/main/res/drawable/outline_cancel_24.xml
+ delete mode 100644 app/src/main/res/drawable/outline_content_copy_24.xml
+ delete mode 100644 app/src/main/res/drawable/sample.webp
+ delete mode 100644 app/src/main/res/drawable/sample1.webp
+ delete mode 100644 app/src/main/res/drawable/sample2.webp
+ delete mode 100644 app/src/main/res/drawable/sample3.webp
+ delete mode 100644 app/src/main/res/drawable/seal.xml
+ rename app/src/main/res/{mipmap-anydpi-v26 => mipmap-anydpi}/ic_launcher.xml (100%)
+ rename app/src/main/res/{mipmap-anydpi-v26 => mipmap-anydpi}/ic_launcher_round.xml (100%)
+ delete mode 100644 app/src/main/res/mipmap-hdpi/ic_launcher.png
+ delete mode 100644 app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png
+ delete mode 100644 app/src/main/res/mipmap-hdpi/ic_launcher_round.png
+ delete mode 100644 app/src/main/res/mipmap-mdpi/ic_launcher.png
+ delete mode 100644 app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png
+ delete mode 100644 app/src/main/res/mipmap-mdpi/ic_launcher_round.png
+ delete mode 100644 app/src/main/res/mipmap-xhdpi/ic_launcher.png
+ delete mode 100644 app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png
+ delete mode 100644 app/src/main/res/mipmap-xhdpi/ic_launcher_round.png
+ delete mode 100644 app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+ delete mode 100644 app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png
+ delete mode 100644 app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png
+ delete mode 100644 app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+ delete mode 100644 app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png
+ delete mode 100644 app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
+ delete mode 100644 app/src/main/res/resources.properties
+ delete mode 100644 app/src/main/res/values-ar-rSA/strings.xml
+ delete mode 100644 app/src/main/res/values-ar/strings.xml
+ delete mode 100644 app/src/main/res/values-az/strings.xml
+ delete mode 100644 app/src/main/res/values-be/strings.xml
+ delete mode 100644 app/src/main/res/values-bn/strings.xml
+ delete mode 100644 app/src/main/res/values-ca/strings.xml
+ delete mode 100644 app/src/main/res/values-ckb/strings.xml
+ delete mode 100644 app/src/main/res/values-cs/strings.xml
+ delete mode 100644 app/src/main/res/values-da/strings.xml
+ delete mode 100644 app/src/main/res/values-de/strings.xml
+ delete mode 100644 app/src/main/res/values-el/strings.xml
+ delete mode 100644 app/src/main/res/values-es/strings.xml
+ delete mode 100644 app/src/main/res/values-eu/strings.xml
+ delete mode 100644 app/src/main/res/values-fa/strings.xml
+ delete mode 100644 app/src/main/res/values-fil/strings.xml
+ delete mode 100644 app/src/main/res/values-fr/strings.xml
+ delete mode 100644 app/src/main/res/values-gl/strings.xml
+ delete mode 100644 app/src/main/res/values-hi/strings.xml
+ delete mode 100644 app/src/main/res/values-hr/strings.xml
+ delete mode 100644 app/src/main/res/values-hu/strings.xml
+ delete mode 100644 app/src/main/res/values-in/strings.xml
+ delete mode 100644 app/src/main/res/values-it/strings.xml
+ delete mode 100644 app/src/main/res/values-iw/strings.xml
+ delete mode 100644 app/src/main/res/values-ja/strings.xml
+ delete mode 100644 app/src/main/res/values-ji/strings.xml
+ delete mode 100644 app/src/main/res/values-kab/strings.xml
+ delete mode 100644 app/src/main/res/values-km/strings.xml
+ delete mode 100644 app/src/main/res/values-kmr/strings.xml
+ delete mode 100644 app/src/main/res/values-kn/strings.xml
+ delete mode 100644 app/src/main/res/values-ko/strings.xml
+ delete mode 100644 app/src/main/res/values-lt/strings.xml
+ delete mode 100644 app/src/main/res/values-lv/strings.xml
+ delete mode 100644 app/src/main/res/values-ml/strings.xml
+ delete mode 100644 app/src/main/res/values-mn/strings.xml
+ delete mode 100644 app/src/main/res/values-mr/strings.xml
+ delete mode 100644 app/src/main/res/values-ms/strings.xml
+ delete mode 100644 app/src/main/res/values-nb/strings.xml
+ create mode 100644 app/src/main/res/values-night/colors.xml
+ create mode 100644 app/src/main/res/values-night/themes.xml
+ delete mode 100644 app/src/main/res/values-nl/strings.xml
+ delete mode 100644 app/src/main/res/values-nn/strings.xml
+ delete mode 100644 app/src/main/res/values-or/strings.xml
+ delete mode 100644 app/src/main/res/values-pa/strings.xml
+ delete mode 100644 app/src/main/res/values-pl/strings.xml
+ delete mode 100644 app/src/main/res/values-pt-rBR/strings.xml
+ delete mode 100644 app/src/main/res/values-pt-rPT/strings.xml
+ delete mode 100644 app/src/main/res/values-pt/strings.xml
+ delete mode 100644 app/src/main/res/values-ro/strings.xml
+ delete mode 100644 app/src/main/res/values-ru/strings.xml
+ delete mode 100644 app/src/main/res/values-si/strings.xml
+ delete mode 100644 app/src/main/res/values-sk/strings.xml
+ delete mode 100644 app/src/main/res/values-sl/strings.xml
+ delete mode 100644 app/src/main/res/values-sr/strings.xml
+ delete mode 100644 app/src/main/res/values-sv/strings.xml
+ delete mode 100644 app/src/main/res/values-ta/strings.xml
+ delete mode 100644 app/src/main/res/values-th/strings.xml
+ delete mode 100644 app/src/main/res/values-tr/strings.xml
+ delete mode 100644 app/src/main/res/values-uk/strings.xml
+ delete mode 100644 app/src/main/res/values-ur/strings.xml
+ delete mode 100644 app/src/main/res/values-uz/strings.xml
+ delete mode 100644 app/src/main/res/values-vi/strings.xml
+ delete mode 100644 app/src/main/res/values-zh-rCN/strings.xml
+ delete mode 100644 app/src/main/res/values-zh-rTW/strings.xml
+ create mode 100644 app/src/main/res/values/colors.xml
+ create mode 100644 app/src/main/res/xml/file_paths.xml
+ delete mode 100644 app/src/main/res/xml/provider_paths.xml
+ create mode 100644 app/src/test/java/com/github/kusl/seal/data/SettingsSerializationTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/seal/download/ProgressThrottleTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/seal/storage/WorkFilesTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/seal/ui/ScreensTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/seal/util/FormattingTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/seal/ytdlp/ArgumentTokenizerTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/seal/ytdlp/CommandBuilderTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/seal/ytdlp/FormatOptionsTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/seal/ytdlp/MediaInfoParserTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/seal/ytdlp/YtDlpOutputTest.kt
+ delete mode 100644 app/src/test/java/com/junkfood/seal/ExampleUnitTest.kt
+ delete mode 100644 build.gradle.kts
+ delete mode 100644 buildSrc/.gitignore
+ delete mode 100644 buildSrc/build.gradle.kts
+ delete mode 100644 buildSrc/src/main/kotlin/Version.kt
+ delete mode 100644 color/.gitignore
+ delete mode 100644 color/build.gradle.kts
+ delete mode 100644 color/proguard-rules.pro
+ delete mode 100644 color/src/main/java/com/kyant/monet/ColorSpec.kt
+ delete mode 100644 color/src/main/java/com/kyant/monet/Monet.kt
+ delete mode 100644 color/src/main/java/com/kyant/monet/PaletteStyle.kt
+ delete mode 100644 color/src/main/java/com/kyant/monet/TonalPalettes.kt
+ delete mode 100644 color/src/main/java/io/material/hct/Cam16.kt
+ delete mode 100644 color/src/main/java/io/material/hct/Hct.kt
+ delete mode 100644 color/src/main/java/io/material/hct/HctSolver.kt
+ delete mode 100644 color/src/main/java/io/material/hct/ViewingConditions.kt
+ delete mode 100644 color/src/main/java/io/material/utils/ColorUtils.kt
+ delete mode 100644 color/src/main/java/io/material/utils/MathUtils.kt
+ delete mode 100644 color/src/main/java/io/material/utils/StringUtils.kt
+ create mode 100644 docs/architecture.md
+ delete mode 100644 fastlane/metadata/android/ar-SA/full_description.txt
+ delete mode 100644 fastlane/metadata/android/ar-SA/short_description.txt
+ delete mode 100644 fastlane/metadata/android/ar-SA/title.txt
+ delete mode 100644 fastlane/metadata/android/bn/short_description.txt
+ delete mode 100644 fastlane/metadata/android/bn/title.txt
+ delete mode 100644 fastlane/metadata/android/de-DE/changelogs/10320.txt
+ delete mode 100644 fastlane/metadata/android/de-DE/changelogs/10330.txt
+ delete mode 100644 fastlane/metadata/android/de-DE/changelogs/10340.txt
+ delete mode 100644 fastlane/metadata/android/de-DE/changelogs/10350.txt
+ delete mode 100644 fastlane/metadata/android/de-DE/full_description.txt
+ delete mode 100644 fastlane/metadata/android/de-DE/short_description.txt
+ delete mode 100644 fastlane/metadata/android/de-DE/title.txt
+ delete mode 100644 fastlane/metadata/android/en-US/changelogs/10704.txt
+ delete mode 100644 fastlane/metadata/android/en-US/changelogs/10714.txt
+ delete mode 100644 fastlane/metadata/android/en-US/changelogs/10724.txt
+ delete mode 100644 fastlane/metadata/android/en-US/changelogs/10734.txt
+ delete mode 100644 fastlane/metadata/android/en-US/changelogs/10804.txt
+ delete mode 100644 fastlane/metadata/android/en-US/changelogs/10814.txt
+ delete mode 100644 fastlane/metadata/android/en-US/changelogs/10824.txt
+ delete mode 100644 fastlane/metadata/android/en-US/full_description.txt
+ delete mode 100644 fastlane/metadata/android/en-US/images/icon.png
+ delete mode 100644 fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg
+ delete mode 100644 fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg
+ delete mode 100644 fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg
+ delete mode 100644 fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg
+ delete mode 100644 fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg
+ delete mode 100644 fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg
+ delete mode 100644 fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg
+ delete mode 100644 fastlane/metadata/android/en-US/images/phoneScreenshots/8.jpg
+ delete mode 100644 fastlane/metadata/android/en-US/images/phoneScreenshots/9.jpg
+ delete mode 100644 fastlane/metadata/android/en-US/short_description.txt
+ delete mode 100644 fastlane/metadata/android/en-US/title.txt
+ delete mode 100644 fastlane/metadata/android/es/changelogs/10320.txt
+ delete mode 100644 fastlane/metadata/android/es/changelogs/10330.txt
+ delete mode 100644 fastlane/metadata/android/es/changelogs/10340.txt
+ delete mode 100644 fastlane/metadata/android/es/full_description.txt
+ delete mode 100644 fastlane/metadata/android/es/short_description.txt
+ delete mode 100644 fastlane/metadata/android/es/title.txt
+ delete mode 100644 fastlane/metadata/android/fr-FR/changelogs/10350.txt
+ delete mode 100644 fastlane/metadata/android/fr-FR/full_description.txt
+ delete mode 100644 fastlane/metadata/android/fr-FR/short_description.txt
+ delete mode 100644 fastlane/metadata/android/fr-FR/title.txt
+ delete mode 100644 fastlane/metadata/android/hi/full_description.txt
+ delete mode 100644 fastlane/metadata/android/hi/short_description.txt
+ delete mode 100644 fastlane/metadata/android/hi/title.txt
+ delete mode 100644 fastlane/metadata/android/hr/changelogs/10330.txt
+ delete mode 100644 fastlane/metadata/android/hr/changelogs/10340.txt
+ delete mode 100644 fastlane/metadata/android/hr/full_description.txt
+ delete mode 100644 fastlane/metadata/android/hr/short_description.txt
+ delete mode 100644 fastlane/metadata/android/hr/title.txt
+ delete mode 100644 fastlane/metadata/android/id/full_description.txt
+ delete mode 100644 fastlane/metadata/android/id/short_description.txt
+ delete mode 100644 fastlane/metadata/android/id/title.txt
+ delete mode 100644 fastlane/metadata/android/it/full_description.txt
+ delete mode 100644 fastlane/metadata/android/it/short_description.txt
+ delete mode 100644 fastlane/metadata/android/it/title.txt
+ delete mode 100644 fastlane/metadata/android/ja/full_description.txt
+ delete mode 100644 fastlane/metadata/android/ja/short_description.txt
+ delete mode 100644 fastlane/metadata/android/ja/title.txt
+ delete mode 100644 fastlane/metadata/android/ml/full_description.txt
+ delete mode 100644 fastlane/metadata/android/ml/short_description.txt
+ delete mode 100644 fastlane/metadata/android/ml/title.txt
+ delete mode 100644 fastlane/metadata/android/nb-NO/full_description.txt
+ delete mode 100644 fastlane/metadata/android/nb-NO/short_description.txt
+ delete mode 100644 fastlane/metadata/android/nb-NO/title.txt
+ delete mode 100644 fastlane/metadata/android/nl-NL/changelogs/10350.txt
+ delete mode 100644 fastlane/metadata/android/nl-NL/full_description.txt
+ delete mode 100644 fastlane/metadata/android/nl-NL/short_description.txt
+ delete mode 100644 fastlane/metadata/android/nl-NL/title.txt
+ delete mode 100644 fastlane/metadata/android/pt-BR/short_description.txt
+ delete mode 100644 fastlane/metadata/android/pt-BR/title.txt
+ delete mode 100644 fastlane/metadata/android/ru/full_description.txt
+ delete mode 100644 fastlane/metadata/android/ru/short_description.txt
+ delete mode 100644 fastlane/metadata/android/ru/title.txt
+ delete mode 100644 fastlane/metadata/android/th/full_description.txt
+ delete mode 100644 fastlane/metadata/android/th/short_description.txt
+ delete mode 100644 fastlane/metadata/android/th/title.txt
+ delete mode 100644 fastlane/metadata/android/uk/full_description.txt
+ delete mode 100644 fastlane/metadata/android/uk/short_description.txt
+ delete mode 100644 fastlane/metadata/android/uk/title.txt
+ delete mode 100644 fastlane/metadata/android/vi/changelogs/10320.txt
+ delete mode 100644 fastlane/metadata/android/vi/full_description.txt
+ delete mode 100644 fastlane/metadata/android/vi/short_description.txt
+ delete mode 100644 fastlane/metadata/android/vi/title.txt
+ delete mode 100644 fastlane/metadata/android/zh-CN/full_description.txt
+ delete mode 100644 fastlane/metadata/android/zh-CN/short_description.txt
+ delete mode 100644 fastlane/metadata/android/zh-CN/title.txt
+ delete mode 100644 fastlane/metadata/android/zh-TW/changelogs/10330.txt
+ delete mode 100644 fastlane/metadata/android/zh-TW/full_description.txt
+ delete mode 100644 fastlane/metadata/android/zh-TW/short_description.txt
+ delete mode 100644 fastlane/metadata/android/zh-TW/title.txt
+ create mode 100644 gradle/gradle-daemon-jvm.properties
+ delete mode 100644 translations/README-ar.md
+ delete mode 100644 translations/README-az.md
+ delete mode 100644 translations/README-bn.md
+ delete mode 100644 translations/README-fa.md
+ delete mode 100644 translations/README-hi.md
+ delete mode 100644 translations/README-id.md
+ delete mode 100644 translations/README-it.md
+ delete mode 100644 translations/README-ja.md
+ delete mode 100644 translations/README-pt.md
+ delete mode 100644 translations/README-ru.md
+ delete mode 100644 translations/README-sr.md
+ delete mode 100644 translations/README-th.md
+ delete mode 100644 translations/README-ua.md
+ delete mode 100644 translations/README-zh_Hans.md
+ delete mode 100644 translations/README-zh_Hant.md
+kushal@fedora:~/src/kotlin/Seal$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
