@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 8 and 9 save to Download/Seal as plain files; this lets other apps open them. -->
+<paths>
+    <external-path
+        name="downloads"
+        path="Download/" />
+</paths>

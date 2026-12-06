@@ -1,165 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- yt-dlp needs the network; the app itself never talks to anything but the sites you paste. -->
     <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
-    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
-    <uses-permission
-        android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
-        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
-
-    <queries>
-        <intent>
-            <action android:name="android.intent.action.VIEW" />
-
-            <category android:name="android.intent.category.BROWSABLE" />
-
-            <data android:scheme="https" />
-        </intent>
-    </queries>
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- Android 8 and 9 only: saving to Download/Seal. Android 10+ uses MediaStore and needs nothing. -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
 
     <!--
-      android:extractNativeLibs is intentionally NOT declared here. It is injected into the
-      merged manifest by `packaging { jniLibs { useLegacyPackaging = true } }` in
-      app/build.gradle.kts — the AGP-blessed home for it. Declaring it in both places is what
-      produced the "extractNativeLibs should not be specified in this source AndroidManifest.xml"
-      warning on every build. Do not re-add it; youtubedl-android still gets its extracted
-      native files either way.
+      allowBackup is off because files/cookies.txt can hold login sessions, and Android backups
+      would copy it off the device.
     -->
     <application
-        android:name=".App"
-        android:allowBackup="true"
+        android:name=".SealApp"
+        android:allowBackup="false"
         android:enableOnBackInvokedCallback="true"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
-        android:supportsRtl="true">
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Seal">
 
-        <!--
-          Sentry: we disable auto-init so App.kt can initialize the SDK manually with full
-          programmatic control (see App.initSentry()). The DSN and all other options live there.
-          This meta-data only controls the SentryInitProvider ContentProvider; manual init still
-          reads any Sentry meta-data declared here.
-        -->
+        <!-- SealApp starts Sentry itself, after reading nothing from disk on the main thread. -->
         <meta-data
             android:name="io.sentry.auto-init"
             android:value="false" />
-        <!--
-          ANR stack profiling (SDK 8.35.0+): when an ANR is detected, capture a profile (flamegraph)
-          of what the main thread was doing, store it to disk, and attach it to the ANR event on the
-          next launch. Set here (rather than in code) because it's an experimental option that the
-          manifest reader supports directly. Set to 0.0 to disable.
-        -->
-        <meta-data
-            android:name="io.sentry.anr.profiling.sample-rate"
-            android:value="1.0" />
-
-        <activity
-            android:name=".CrashReportActivity"
-            android:exported="false"
-            android:label="CrashReportActivity"
-            android:theme="@style/Theme.Seal" />
-        <activity
-            android:name=".QuickDownloadActivity"
-            android:excludeFromRecents="true"
-            android:exported="true"
-            android:label="@string/title_activity_share"
-            android:launchMode="singleInstance"
-            android:theme="@style/Theme.Seal.Dialog">
-            <intent-filter>
-                <action android:name="android.intent.action.SEND" />
-
-                <category android:name="android.intent.category.DEFAULT" />
-
-                <data android:mimeType="text/plain" />
-            </intent-filter>
-            <intent-filter>
-                <action android:name="android.intent.action.VIEW" />
-
-                <category android:name="android.intent.category.DEFAULT" />
-                <category android:name="android.intent.category.BROWSABLE" />
-
-                <data android:scheme="http" />
-                <data android:scheme="https" />
-                <data android:mimeType="video/*" />
-                <data android:mimeType="audio/*" />
-            </intent-filter>
-        </activity>
-
-        <!--
-          specialUse foreground service: yt-dlp media downloads don't fit any concrete FGS type
-          (dataSync has a 6-hour timeout; mediaProcessing is for transcoding local media). The
-          <property> below is the Android-14+ way to declare *what* the special use is — it's
-          surfaced in `dumpsys` and required by Play review (irrelevant here, but it costs nothing
-          and documents intent). specialUse has no system-imposed runtime timeout on Android 15+.
-        -->
-        <service
-            android:name=".DownloadService"
-            android:enabled="true"
-            android:exported="false"
-            android:foregroundServiceType="specialUse">
-            <property
-                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-                android:value="User-initiated media downloads via the bundled yt-dlp/ffmpeg, with per-task progress notifications" />
-        </service>
 
         <activity
             android:name=".MainActivity"
-            android:configChanges="orientation"
             android:exported="true"
             android:launchMode="singleTask"
-            android:screenOrientation="unspecified"
-            android:theme="@style/Theme.Seal">
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
-
                 <category android:name="android.intent.category.DEFAULT" />
-
                 <data android:mimeType="text/plain" />
-            </intent-filter>
-            <intent-filter>
-                <action android:name="android.intent.action.VIEW" />
-
-                <category android:name="android.intent.category.DEFAULT" />
-                <category android:name="android.intent.category.BROWSABLE" />
-
-                <data android:scheme="http" />
-                <data android:scheme="https" />
-                <data android:mimeType="video/*" />
-                <data android:mimeType="audio/*" />
             </intent-filter>
         </activity>
 
+        <!--
+          specialUse: user-started yt-dlp downloads fit no concrete type. dataSync has a 6-hour daily
+          cap on Android 15+, and mediaProcessing is for transcoding local files.
+        -->
         <service
-            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
-            android:enabled="false"
-            android:exported="false">
-            <meta-data
-                android:name="autoStoreLocales"
-                android:value="true" />
+            android:name=".download.DownloadService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-started media downloads with the bundled yt-dlp and FFmpeg" />
         </service>
 
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="${applicationId}.provider"
+            android:authorities="${applicationId}.files"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
-                android:resource="@xml/provider_paths" />
+                android:resource="@xml/file_paths" />
         </provider>
-
-        <receiver android:name=".NotificationActionReceiver" />
     </application>
 
 </manifest>

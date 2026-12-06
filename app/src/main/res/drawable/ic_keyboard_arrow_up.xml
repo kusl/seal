@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Symbols "keyboard_arrow_up" (Apache License 2.0), from the @material-symbols/svg-400 npm package. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <group android:translateY="960">
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M480-554 283-357l-43-43 240-240 240 240-43 43-197-197Z" />
+    </group>
+</vector>
