@@ -5,7 +5,7 @@
 # The same AGP / Kotlin / Compose combination builds kusl/scribblepad on GitHub Actions today.
 agp = "9.5.3"
 # Kotlin 2.5.0 shipped on 2026-12-02. Stay on 2.4 until AGP and Compose have caught up.
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # Compose 1.13 / Material 3 1.5. Needs compileSdk 37.1 (see app/build.gradle.kts).
 composeBom = "2026.12.00"
 activity = "1.13.0"
@@ -13,13 +13,13 @@ core = "1.19.1"
 lifecycle = "2.11.1"
 datastore = "1.3.0"
 documentfile = "1.1.0"
-serialization = "1.11.0"
+serialization = "1.13.0"
 # Double-check on Maven Central: 3.4.0 is the last version this project has resolved; newer 3.x may exist.
-coil = "3.4.0"
+coil = "3.6.3"
 # 0.18.x adds 16 KB page-size support (needed on Android 15+ devices with 16 KB pages).
 youtubedlAndroid = "0.18.1"
 # Double-check on Maven Central: newest release labelled stable on GitHub when this was written.
-sentry = "8.58.0"
+sentry = "8.67.0"
 junit = "4.13.2"
 robolectric = "4.18.1"
 
