@@ -1,6 +1,6 @@
 ===============================================================================
 PROJECT EXPORT (GIT TRACKED ONLY)
-Generated: Tue Sep  1 09:46:29 PM EDT 2026
+Generated: Sun Dec  6 08:26:05 AM EST 2026
 Project Path: /home/kushal/src/kotlin/Seal
 ===============================================================================
 
@@ -442,6 +442,8 @@ DIRECTORY STRUCTURE:
 ├── docs
 │   └── llm
 │       ├── KEYSTORE.md
+│       ├── claude
+│       │   └── 1.md
 │       ├── claude.md
 │       ├── dump.txt
 │       ├── error.txt
@@ -3014,7 +3016,7 @@ Public License instead of this License.  But first, please read
 
 ================================================================================
 FILE: README.md
-SIZE: 17.61 KB
+SIZE: 17.92 KB
 ================================================================================
 
 <div align="center">
@@ -3113,6 +3115,7 @@ Signed releases are built automatically via GitHub Actions on every push to `mai
 
 This fork diverges from upstream in the following areas. Changes accumulate across rounds of work; each round preserves all fixes from prior rounds.
 
+<p><!-- sponsors --><a href="https://github.com/Opposum102"><img src="https:&#x2F;&#x2F;github.com&#x2F;Opposum102.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/fmerenda"><img src="https:&#x2F;&#x2F;github.com&#x2F;fmerenda.png" width="60px" alt="User avatar: " /></a><!-- sponsors --></p>
 ### Freeze & ANR Diagnosis (Rounds 1–5)
 
 A persistent UI freeze after heavy app-switching — where the app stops responding for 1–4 seconds and recovers, with no logs anywhere — was the main focus of this fork's engineering work.
