@@ -1,3 +1,88 @@
+kushal@fedora:~/src/bash$ cd /home/kushal/src/kotlin/Seal; time bash export.sh > /home/kushal/src/kotlin/Seal/docs/llm/output.txt
+
+real	0m3.748s
+user	0m1.833s
+sys	0m2.601s
+kushal@fedora:~/src/kotlin/Seal$ cd ~/src/kotlin/Seal/; time git remote show; time git remote show origin; time git remote show mine; time git fetch; time git status; time git push mine --all; time git remote show mine; time bash export.sh; time git status; time git add .; time git status; time git commit --message "run dump"; time git push mine --all;
+mine
+origin
+
+real	0m0.015s
+user	0m0.002s
+sys	0m0.001s
+* remote origin
+  Fetch URL: https://github.com/JunkFood02/Seal
+  Push  URL: https://github.com/JunkFood02/Seal
+  HEAD branch: main
+  Remote branches:
+    main tracked
+    v1.x tracked
+  Local branches configured for 'git pull':
+    main merges with remote main
+    v1.x merges with remote v1.x
+  Local refs configured for 'git push':
+    main pushes to main (fast-forwardable)
+    v1.x pushes to v1.x (up to date)
+
+real	0m0.213s
+user	0m0.013s
+sys	0m0.015s
+* remote mine
+  Fetch URL: git@github.com:kusl/seal.git
+  Push  URL: git@github.com:kusl/seal.git
+  HEAD branch: main
+  Remote branches:
+    kus-2026-09-01 tracked
+    main           tracked
+    v1.x           tracked
+  Local refs configured for 'git push':
+    kus-2026-09-01 pushes to kus-2026-09-01 (up to date)
+    main           pushes to main           (local out of date)
+    v1.x           pushes to v1.x           (up to date)
+
+real	0m0.512s
+user	0m0.009s
+sys	0m0.009s
+
+real	0m0.149s
+user	0m0.009s
+sys	0m0.018s
+On branch main
+Your branch is ahead of 'origin/main' by 67 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+
+real	0m0.007s
+user	0m0.002s
+sys	0m0.005s
+To github.com:kusl/seal.git
+ ! [rejected]          main -> main (non-fast-forward)
+error: failed to push some refs to 'github.com:kusl/seal.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+real	0m0.595s
+user	0m0.010s
+sys	0m0.007s
+* remote mine
+  Fetch URL: git@github.com:kusl/seal.git
+  Push  URL: git@github.com:kusl/seal.git
+  HEAD branch: main
+  Remote branches:
+    kus-2026-09-01 tracked
+    main           tracked
+    v1.x           tracked
+  Local refs configured for 'git push':
+    kus-2026-09-01 pushes to kus-2026-09-01 (up to date)
+    main           pushes to main           (local out of date)
+    v1.x           pushes to v1.x           (up to date)
+
+real	0m0.479s
+user	0m0.010s
+sys	0m0.009s
 ==============================================
   Generating Clean Project Export
 ==============================================
@@ -372,3 +457,70 @@ Processed: translations/README-zh_Hans.md
 Processed: translations/README-zh_Hant.md
 
 Export Complete: docs/llm/dump.txt
+
+real	0m3.749s
+user	0m1.872s
+sys	0m2.640s
+On branch main
+Your branch is ahead of 'origin/main' by 67 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   docs/llm/dump.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+real	0m0.022s
+user	0m0.014s
+sys	0m0.007s
+warning: in the working copy of 'docs/llm/dump.txt', CRLF will be replaced by LF the next time Git touches it
+
+real	0m0.040s
+user	0m0.032s
+sys	0m0.007s
+On branch main
+Your branch is ahead of 'origin/main' by 67 commits.
+  (use "git push" to publish your local commits)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   docs/llm/dump.txt
+
+
+real	0m0.021s
+user	0m0.013s
+sys	0m0.008s
+[main 0ee86db6] run dump
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+real	0m0.042s
+user	0m0.029s
+sys	0m0.012s
+To github.com:kusl/seal.git
+ ! [rejected]          main -> main (non-fast-forward)
+error: failed to push some refs to 'github.com:kusl/seal.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+real	0m0.559s
+user	0m0.007s
+sys	0m0.009s
+kushal@fedora:~/src/kotlin/Seal$ time git push mine --all --force-with-lease
+Enumerating objects: 649, done.
+Counting objects: 100% (649/649), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (285/285), done.
+Writing objects: 100% (578/578), 1.09 MiB | 15.12 MiB/s, done.
+Total 578 (delta 311), reused 365 (delta 185), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (311/311), completed with 41 local objects.
+To github.com:kusl/seal.git
+ + b14280b4...0ee86db6 main -> main (forced update)
+
+real	0m2.933s
+user	0m0.121s
+sys	0m0.055s
+kushal@fedora:~/src/kotlin/Seal$ 
