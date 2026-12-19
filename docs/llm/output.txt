@@ -5798,3 +5798,123 @@ kushal@fedora:~/src/kotlin/Seal$
 
 
 
+==============================================
+  Generating Clean Project Export
+==============================================
+Generating directory structure...
+Collecting and cleaning file contents...
+Processed: .gitattributes
+Processed: .github/dependabot.yml
+Processed: .github/workflows/pr-check.yml
+Processed: .github/workflows/release.yml
+Processed: .gitignore
+Processed: CHANGELOG.md
+Processed: LICENSE
+Processed: README.md
+Processed: app/build.gradle.kts
+Processed: app/proguard-rules.pro
+Processed: app/src/main/AndroidManifest.xml
+Processed: app/src/main/java/com/github/kusl/seal/AppContainer.kt
+Processed: app/src/main/java/com/github/kusl/seal/CrashReporting.kt
+Processed: app/src/main/java/com/github/kusl/seal/MainActivity.kt
+Processed: app/src/main/java/com/github/kusl/seal/SealApp.kt
+Processed: app/src/main/java/com/github/kusl/seal/data/History.kt
+Processed: app/src/main/java/com/github/kusl/seal/data/Settings.kt
+Processed: app/src/main/java/com/github/kusl/seal/data/Stores.kt
+Processed: app/src/main/java/com/github/kusl/seal/download/DownloadManager.kt
+Processed: app/src/main/java/com/github/kusl/seal/download/DownloadService.kt
+Processed: app/src/main/java/com/github/kusl/seal/download/DownloadTask.kt
+Processed: app/src/main/java/com/github/kusl/seal/download/Notifications.kt
+Processed: app/src/main/java/com/github/kusl/seal/download/ProgressThrottle.kt
+Processed: app/src/main/java/com/github/kusl/seal/storage/FileActions.kt
+Processed: app/src/main/java/com/github/kusl/seal/storage/OutputStore.kt
+Processed: app/src/main/java/com/github/kusl/seal/storage/WorkFiles.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/SealAppUi.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/components/Components.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/download/DownloadScreen.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/download/DownloadViewModel.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/download/FormatSheet.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/history/HistoryScreen.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/queue/QueueScreen.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/settings/SettingsScreen.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/theme/Color.kt
+Processed: app/src/main/java/com/github/kusl/seal/ui/theme/Theme.kt
+Processed: app/src/main/java/com/github/kusl/seal/util/Formatting.kt
+Processed: app/src/main/java/com/github/kusl/seal/ytdlp/ArgumentTokenizer.kt
+Processed: app/src/main/java/com/github/kusl/seal/ytdlp/CommandBuilder.kt
+Processed: app/src/main/java/com/github/kusl/seal/ytdlp/MediaInfo.kt
+Processed: app/src/main/java/com/github/kusl/seal/ytdlp/MediaInfoParser.kt
+Processed: app/src/main/java/com/github/kusl/seal/ytdlp/YtDlpOutput.kt
+Processed: app/src/main/java/com/github/kusl/seal/ytdlp/YtDlpRuntime.kt
+Processed: app/src/main/res/drawable/ic_article.xml
+Processed: app/src/main/res/drawable/ic_check_circle.xml
+Processed: app/src/main/res/drawable/ic_clear_all.xml
+Processed: app/src/main/res/drawable/ic_close.xml
+Processed: app/src/main/res/drawable/ic_content_copy.xml
+Processed: app/src/main/res/drawable/ic_content_paste.xml
+Processed: app/src/main/res/drawable/ic_delete.xml
+Processed: app/src/main/res/drawable/ic_download.xml
+Processed: app/src/main/res/drawable/ic_download_filled.xml
+Processed: app/src/main/res/drawable/ic_downloading.xml
+Processed: app/src/main/res/drawable/ic_downloading_filled.xml
+Processed: app/src/main/res/drawable/ic_error.xml
+Processed: app/src/main/res/drawable/ic_history.xml
+Processed: app/src/main/res/drawable/ic_history_filled.xml
+Processed: app/src/main/res/drawable/ic_keyboard_arrow_up.xml
+Processed: app/src/main/res/drawable/ic_launcher_foreground.xml
+Processed: app/src/main/res/drawable/ic_launcher_monochrome.xml
+Processed: app/src/main/res/drawable/ic_link.xml
+Processed: app/src/main/res/drawable/ic_more_vert.xml
+Processed: app/src/main/res/drawable/ic_movie.xml
+Processed: app/src/main/res/drawable/ic_music_note.xml
+Processed: app/src/main/res/drawable/ic_open_in_new.xml
+Processed: app/src/main/res/drawable/ic_playlist_play.xml
+Processed: app/src/main/res/drawable/ic_refresh.xml
+Processed: app/src/main/res/drawable/ic_search.xml
+Processed: app/src/main/res/drawable/ic_settings.xml
+Processed: app/src/main/res/drawable/ic_settings_filled.xml
+Processed: app/src/main/res/drawable/ic_share.xml
+Processed: app/src/main/res/drawable/ic_stop_circle.xml
+Processed: app/src/main/res/drawable/ic_tune.xml
+Processed: app/src/main/res/mipmap-anydpi/ic_launcher.xml
+Processed: app/src/main/res/mipmap-anydpi/ic_launcher_round.xml
+Processed: app/src/main/res/values-night/colors.xml
+Processed: app/src/main/res/values-night/themes.xml
+Processed: app/src/main/res/values/colors.xml
+Processed: app/src/main/res/values/ic_launcher_background.xml
+Processed: app/src/main/res/values/strings.xml
+Processed: app/src/main/res/values/themes.xml
+Processed: app/src/main/res/xml/file_paths.xml
+Processed: app/src/test/java/com/github/kusl/seal/data/SettingsSerializationTest.kt
+Processed: app/src/test/java/com/github/kusl/seal/download/ProgressThrottleTest.kt
+Processed: app/src/test/java/com/github/kusl/seal/storage/WorkFilesTest.kt
+Processed: app/src/test/java/com/github/kusl/seal/ui/ScreensTest.kt
+Processed: app/src/test/java/com/github/kusl/seal/util/FormattingTest.kt
+Processed: app/src/test/java/com/github/kusl/seal/ytdlp/ArgumentTokenizerTest.kt
+Processed: app/src/test/java/com/github/kusl/seal/ytdlp/CommandBuilderTest.kt
+Processed: app/src/test/java/com/github/kusl/seal/ytdlp/FormatOptionsTest.kt
+Processed: app/src/test/java/com/github/kusl/seal/ytdlp/MediaInfoParserTest.kt
+Processed: app/src/test/java/com/github/kusl/seal/ytdlp/YtDlpOutputTest.kt
+Processed: docs/architecture.md
+Processed: gradle.properties
+Processed: gradle/gradle-daemon-jvm.properties
+Processed: gradle/libs.versions.toml
+Processed: gradle/wrapper/gradle-wrapper.properties
+Processed: gradlew
+Processed: gradlew.bat
+Processed: settings.gradle.kts
+
+Export Complete: docs/llm/dump.txt
+
+
+
+kushal@fedora:~/src/dotnet/GeminiClient$ cd /home/kushal/src/kotlin/Seal; time bash export.sh >> /home/kushal/src/kotlin/Seal/docs/llm/output.txt
+
+real	0m1.019s
+user	0m0.489s
+sys	0m0.701s
+kushal@fedora:~/src/kotlin/Seal$ 
+
+
+
+
